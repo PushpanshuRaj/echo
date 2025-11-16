@@ -1,4 +1,14 @@
 {
-  "extends": "@workspace/typescript-config/base.json"
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@workspace/ui/*": ["packages/ui/src/*"],
+      "@workspace/math/*": ["packages/math/src/*"]
+    }
+  }
 }
-
